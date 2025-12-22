@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png">
+  <title>Starbucks Coffee Company</title>
+  <style>
+     *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Helvetica, Arial, sans-serif;
+    }
+
+    body{
+      background:#a1d7b3; 
+      color:#1e3932;
+    }
+
+   
+    header{
+      background:#ffffff;
+      padding:20px 60px;
+      display:flex;
+      align-items: center;
+      border-bottom:1px solid #3ca055;
+    }
+
+    header img{
+      width:70px;
+      margin-right:60px;
+      height:80px;
+    }
+
+    nav a{
+      margin-left: 100px;
+      text-decoration:none;
+      color:#06050d;
+      font-weight: 700;
+      font-size: 16px;
+      height: 100%;
+      border-bottom: 5px solid transparent;
+    }
+
+    nav a:hover{
+      color:#0ca572;
+    }
+
+    
+    .hero{
+      background:#00704a; 
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:90px 80px;
+    }
+
+    .hero-text{
+      max-width:45%;
+    }
+
+    .hero-text h1{
+      font-size:90px;
+      margin-bottom:20px;
+      color: #efeae1;
+      font-weight: bold;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      line-height:1.6;
+      margin-bottom:30px;
+      font-style: italic;
+      padding: 10px 0;
+    }
+
+    .btn{
+      background:white;
+      color:#033725;
+      padding:16px 32px;
+      border-radius:80px;
+      border: none;
+      font-size:15px;
+      font-weight: bold;
+      cursor:pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover{
+      background:#033725;
+      color:white;
+    }
+
+    .hero img{
+      width:900px;
+      border-radius: 15px;
+    }
+
+  
+    .section{
+      padding:80px 80px;
+    }
+
+    .section h2{
+      font-size:36px;
+      margin-bottom:50px;
+      color:#06050d;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+      gap:35px;
+    }
+
+    .product{
+      background:#f7f7f7;
+      border-radius:28px;
+      overflow:hidden;
+      cursor:pointer;
+    }
+
+    .product:hover{
+      transform: scale(1.03);
+      transition: 0.3s ease;
+    }
+
+    .product img{
+      width:100%;
+      height:600px;
+      object-fit:cover;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .product div{
+      padding:30px;
+      text-align:center;
+    }
+
+    .product h3{
+      font-size:30px;
+      margin-bottom:10px;
+      font-weight: 700;
+      color:#033725;
+    }
+
+    .product p{
+      font-size:18px;
+      color:#296859;
+    }
+
+    
+    .banner{
+      background:#d4e9e2;
+      padding:80px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+
+    .banner h3{
+      font-size:50px;
+      color:#063c3c;
+      font-weight: 800;
+      max-width:600px;
+    }
+
+    .banner img{
+      width:800px;
+      height: 500px;
+      border-radius:20px;
+      object-fit:cover;
+      margin-top:20px;
+    }
+
+   
+    footer{
+      background:#07af93; 
+      color:white;
+      padding:50px 80px;
+      font-size:14px;
+      line-height:1.6;
+    }
+
+    @media(max-width:768px){
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero img{
+        width:100%;
+        margin-top:30px;
+      }
+
+      .banner{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .banner img{
+        width:100%;
+        height:auto;
+      }
+
+      .hero-text h1{
+        font-size:50px;
+      }
+
+      .hero-text p{
+        font-size:16px;
+      }
+
+      .product img{
+        height:400px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/sco/d/d3/Starbucks_Corporation_Logo_2011.svg" alt="Starbucks Logo">
+    <nav>
+      <a href="menu.html">Menu</a>
+      <a href="#" >Rewards</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Find a Store</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>It's a great day for coffee</h1>
+      <p>Premium handcrafted beverages made with love, thoughtfully designed for those who appreciate true quality and great coffee.</p>
+      <button class="btn">Order now</button>
+    </div>
+    <img src="https://2.bp.blogspot.com/-YTUuIXfZqeg/XN3DULeY7TI/AAAAAAAB4l4/32qp3wrpLv4PdlhUkzFzcuBPOxJ3XLRzgCLcBGAs/s1600/starbucks-header-sarah-yanofsky.jpg" alt="Starbucks Drink">
+  </section>
+  <section class="section">
+    <h2>Featured Drinks</h2> 
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Caffè Latte">
+        <div>
+          <h3>Caffè Latte</h3>
+          <p>Rich espresso with steamed milk.</p>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Mocha">
+        <div>
+          <h3>Mocha</h3>
+          <p>Espresso with chocolate flavor.</p>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://i.pinimg.com/originals/03/9a/8d/039a8db1d5d87dbf3f9831467edf2e95.png" alt="Matcha Green Tea">
+        <div>
+          <h3>Matcha Green Tea</h3>
+          <p>Signature Starbucks green tea.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="banner">
+    <h3>Make the season merrier with a free handcrafted drink with purchase. It's our treat during your first week as a Starbucks Rewards member.</h3>
+    <img src="https://lady.co.uk/sites/default/files/misc/2020/12/shutterstock_1261087687.jpg" alt="Seasonal Offer">
+  </section>
+  <footer>
+    <p>2025 Starbucks Coffee Company. All rights reserved.</p>
+    <p>NO PURCHASE NECESSARY. LEGAL RESIDENTS OF THE 50 UNITED STATES (D.C.) 18 AND OLDER AND WHO ARE MEMBERS OF THE STARBUCKS® REWARDS LOYALTY PROGRAM AT THE TIME OF ENTRY. VOID WHERE PROHIBITED. Starbucks Partners (employees) can win certain instant win game prizes but are not eligible to win sweepstakes prizes. Participating stores only. Promotion ends 1/4/26. For Official Rules, how to enter without purchase, prizes, and odds, visit starbucksforlife.com. Sponsor: Starbucks Corporation, 2401 Utah Ave. S, Seattle, WA 98134.
+
+Starbucks for Life means the winner will receive a daily credit for 30 years for one free food or beverage item at participating Starbucks® stores in the U.S. Starbucks for a Year will be fulfilled as a daily credit for 365 days for one free food or beverage item at participating Starbucks® stores in the U.S. Excludes alcohol.
+
+Prize Plays may be earned on eligible transactions at a participating Starbucks store. Purchases of alcohol and orders placed using Starbucks® Delivers in the Starbucks Mobile App are excluded. See starbucks.com/rewards/terms for details.
+
+Entrants can receive 1 prize play and 1 sweepstakes entry each week and a maximum of 2 prize plays per day plus bonus opportunities to earn additional plays.
+
+**For every Crispy Grilled Cheese on Sourdough purchased between December 2, 2025, and January 5, 2026, in participating stores in the US and Canada, Starbucks will donate $0.50 to World Food Program USA  (www.wfpusa.org/starbucks). This donation will be used to support WFP school meal programs globally, and in the U.S. and Canada through No Kid Hungry (www.nokidhungry.org), to provide up to 12 million meals with a minimum donation of $500,000 and a maximum donation of $3M globally ($1.75M U.S. and Canada). WFP does not endorse any product or service.
+***Valid for new Starbucks Rewards members for 7 days from sign up. Coupon will be available in the offers tab of your Starbucks app following sign up and may take up to 48 hours to arrive. Good at participating U.S. stores for a handcrafted menu-sized beverage ($8 max value) with qualifying purchase. Qualifying purchase excludes alcohol, Starbucks Card and Starbucks Cards reloads. Limit one. Cannot be combined with other offers or discounts. Excludes delivery services. Sign up by 1/5/2026.</p>
+  </footer>
+</body>
+</html>
